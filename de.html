@@ -141,5 +141,35 @@
   </div>
 </footer>
 
+<a href="card/" class="card-tab" id="card-tab" aria-haspopup="dialog">Visitenkarte</a>
+<dialog class="card-panel" id="card-panel" aria-label="Visitenkarte">
+  <div class="card-inner">
+    <button class="card-close" type="button" aria-label="Schließen">×</button>
+    <div class="vcard">
+      <img src="assets/sistem-sports-icon.png" alt="" width="56" height="56">
+      <div><strong>Bastian Sistemich</strong><span>Gründer, Sistem Sports</span><span>International Football Management &amp; Consulting</span></div>
+    </div>
+    <div class="card-qr">
+      <img src="assets/qr-card.svg" alt="QR-Code zur Visitenkarte" width="180" height="180">
+      <p>Scannen, um den Kontakt zu speichern</p>
+    </div>
+    <a class="button" href="assets/bastian-sistemich.vcf" download="Bastian Sistemich.vcf">Kontakt speichern</a>
+    <ul class="card-links">
+      <li><a href="mailto:bastian@sistemsports.com">bastian@sistemsports.com</a></li>
+      <li><a href="https://www.linkedin.com/in/bastian-sistemich-1083a72b6/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://sistemsports.com">sistemsports.com</a></li>
+    </ul>
+  </div>
+</dialog>
+<script>
+(function () {
+  var tab = document.getElementById('card-tab'), dlg = document.getElementById('card-panel');
+  if (!dlg.showModal) return;
+  tab.addEventListener('click', function (e) { e.preventDefault(); dlg.showModal(); });
+  dlg.querySelector('.card-close').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+})();
+</script>
+
 </body>
 </html>
