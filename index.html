@@ -98,11 +98,14 @@
         <p>For inquiries or project discussions, use the form or write to</p>
         <p class="mail"><a href="mailto:info@sistemsports.com">info@sistemsports.com</a></p>
       </div>
-      <!-- Formular: Zugangsschlüssel des Formulardienstes bei access_key eintragen -->
-      <form class="form" action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="FORMULAR-SCHLUESSEL-EINTRAGEN">
-        <input type="hidden" name="subject" value="New inquiry via sistemsports.com">
-        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <!-- Formular: Formspark (Trampoline Software SRL, Belgien), Form-ID gKpzLcYfX -->
+      <form class="form" action="https://submit-form.com/gKpzLcYfX" method="POST">
+        <input type="hidden" name="_redirect" value="https://sistemsports.com/#sent">
+        <input type="hidden" name="_error" value="https://sistemsports.com/#form-error">
+        <input type="hidden" name="_append" value="false">
+        <input type="checkbox" name="_honeypot" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p id="sent" class="notice ok" role="status">Thank you – your message has been sent. You will receive a reply as soon as possible.</p>
+        <p id="form-error" class="notice err" role="alert">Your message could not be sent. Please try again or write to info@sistemsports.com.</p>
         <label>Name<input type="text" name="name" required autocomplete="name"></label>
         <label>Email<input type="email" name="email" required autocomplete="email"></label>
         <label><span>Organisation <span class="opt">(optional)</span></span><input type="text" name="organisation" autocomplete="organization"></label>
