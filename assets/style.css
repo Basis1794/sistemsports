@@ -158,3 +158,32 @@ nav a:hover { color: var(--ink); text-decoration: underline; text-decoration-col
   .legal h1 { font-size: 26px; }
   .foot-inner { flex-direction: column; gap: 8px; }
 }
+
+/* Kontaktkarte: Seitenlasche + Panel */
+.card-tab { position: fixed; right: 0; top: 50%; transform: translateY(-50%); z-index: 6; writing-mode: vertical-rl; rotate: 180deg; background: var(--sage-dark); color: #fff; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: .08em; padding: 16px 10px; border-radius: 0 var(--r) var(--r) 0; border-right: 3px solid var(--clay); box-shadow: 0 2px 10px rgba(31,36,33,.18); }
+.card-tab:hover { background: var(--ink); }
+.card-panel { border: 0; padding: 0; margin: 0 0 0 auto; height: 100%; max-height: none; width: min(380px, 100%); background: #fff; box-shadow: -8px 0 30px rgba(31,36,33,.2); }
+.card-panel::backdrop { background: rgba(31,36,33,.35); }
+.card-panel[open] { animation: card-in .28s ease-out; }
+@keyframes card-in { from { transform: translateX(40px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .card-panel[open] { animation: none; } }
+.card-inner { padding: 28px 28px 32px; border-top: 4px solid var(--clay); min-height: 100%; display: flex; flex-direction: column; gap: 18px; }
+.card-close { align-self: flex-end; background: none; border: 1px solid var(--line); border-radius: var(--r); width: 36px; height: 36px; font-size: 20px; line-height: 1; cursor: pointer; color: var(--soft); }
+.card-close:hover { color: var(--ink); border-color: var(--sage); }
+.vcard { display: flex; gap: 14px; align-items: center; }
+.vcard img { width: 56px; height: 56px; }
+.vcard strong { display: block; font-size: 19px; font-stretch: 106%; }
+.vcard span { display: block; font-size: 14px; color: var(--soft); line-height: 1.4; }
+.card-qr { border: 1px solid var(--line); border-radius: var(--r); padding: 18px; text-align: center; background: var(--tint); }
+.card-qr img { width: 180px; height: 180px; margin: 0 auto 10px; background: #fff; padding: 10px; border-radius: 4px; }
+.card-qr p { margin: 0; font-size: 14px; }
+.card-links { list-style: none; margin: 0; padding: 0; font-size: 15px; }
+.card-links li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+.card-links a { text-decoration: none; }
+.card-links a:hover { text-decoration: underline; text-decoration-color: var(--clay); }
+.card-inner .button { text-align: center; }
+@media (max-width: 560px) { .card-tab { font-size: 12px; padding: 12px 8px; } }
+
+/* Eigenständige Kartenseite (Ziel des QR-Codes) */
+.card-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: var(--tint); padding: 24px; }
+.card-page .card-inner { background: #fff; width: min(400px, 100%); min-height: 0; border-radius: var(--r); box-shadow: 0 6px 24px rgba(31,36,33,.12); }
