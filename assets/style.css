@@ -130,7 +130,7 @@ nav a:hover { color: var(--ink); text-decoration: underline; text-decoration-col
 
 /* Rechtsseiten */
 .legal { padding: 64px 32px 88px; max-width: 780px; }
-.legal h1 { font-size: 34px; margin-bottom: 18px; }
+.legal h1 { font-size: 34px; margin-bottom: 18px; overflow-wrap: break-word; hyphens: auto; }
 .legal h2 { font-size: 19px; margin: 34px 0 6px; }
 .legal h2::after { display: none; }
 
@@ -155,4 +155,6 @@ nav a:hover { color: var(--ink); text-decoration: underline; text-decoration-col
   .form { padding: 20px; }
   .site-foot a { margin: 0 18px 0 0; }
   .legal { padding: 44px 20px 64px; }
+  .legal h1 { font-size: 26px; }
+  .foot-inner { flex-direction: column; gap: 8px; }
 }
