@@ -90,13 +90,40 @@ h1 { font-size: 42px; line-height: 1.12; margin-bottom: 14px; }
 .service li::before { content: ""; position: absolute; left: 0; top: 14px; width: 8px; height: 2px; background: var(--clay); }
 
 /* Founder + Kontakt */
-.founder { padding: 56px 0 72px; border-top: 1px solid var(--line); }
-.founder-grid { display: grid; grid-template-columns: 220px 1fr; gap: 48px; align-items: center; }
+.founder { padding: 64px 0; border-top: 1px solid var(--line); }
+.founder-grid { display: grid; grid-template-columns: 240px 1fr; gap: 48px; align-items: start; }
 .founder h2 { margin-bottom: 2px; }
 .role { color: var(--sage); margin-bottom: 14px; }
 .founder p { max-width: 62ch; }
 .contact-line { margin-top: 22px; }
 .contact-line a { color: var(--ink); font-weight: 600; font-size: 18px; text-decoration: none; border-bottom: 2px solid var(--clay); }
+
+/* Sprachschalter */
+.head-right { display: flex; align-items: center; gap: 28px; }
+.lang { display: flex; gap: 2px; font-size: 13px; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; }
+.lang > * { padding: 4px 9px; text-decoration: none; color: var(--soft); }
+.lang [aria-current] { background: var(--ink); color: #fff; }
+.lang a:hover { color: var(--ink); }
+
+/* Lebenslauf */
+.cv { list-style: none; padding: 0; margin: 18px 0 0; border-top: 1px solid var(--line); }
+.cv li { display: grid; grid-template-columns: 130px 1fr; gap: 16px; padding: 9px 0; border-bottom: 1px solid var(--line); color: var(--soft); }
+.cv-key { font-weight: 600; color: var(--ink); }
+
+/* Kontakt */
+.contact { background: var(--bg-alt); padding: 64px 0 72px; }
+.contact-grid { display: grid; grid-template-columns: 5fr 6fr; gap: 56px; align-items: start; }
+.mail a { color: var(--ink); font-weight: 600; font-size: 18px; text-decoration: none; border-bottom: 2px solid var(--clay); }
+.form { display: grid; gap: 14px; }
+.form label { display: grid; gap: 5px; font-size: 14px; font-weight: 500; }
+.form .opt { font-weight: 400; color: var(--soft); }
+.form input[type=text], .form input[type=email], .form select, .form textarea {
+  font: inherit; font-size: 16px; color: var(--ink); padding: 10px 12px; border: 1px solid #cfd3cf; border-radius: 3px; background: #fff; width: 100%;
+}
+.form .consent { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 13px; color: var(--soft); }
+.form .consent input { margin-top: 3px; }
+.form .button { justify-self: start; border: 0; cursor: pointer; font-family: inherit; }
+.hp { display: none; }
 
 /* Footer */
 .site-foot { border-top: 1px solid var(--line); font-size: 13px; color: var(--soft); }
@@ -113,15 +140,16 @@ h1 { font-size: 42px; line-height: 1.12; margin-bottom: 14px; }
 @media (max-width: 820px) {
   .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 32px; }
   .service-grid { grid-template-columns: 1fr; }
-  .founder-grid { grid-template-columns: 1fr; gap: 28px; }
+  .founder-grid, .contact-grid { grid-template-columns: 1fr; gap: 28px; }
   .founder .pic { max-width: 220px; }
 }
 @media (max-width: 560px) {
   .wrap { padding: 0 20px; }
   .head-inner { height: 64px; }
   .logo img { height: 32px; }
-  nav { gap: 16px; }
-  nav a { font-size: 14px; }
+  nav { display: none; }
+  .cv li { grid-template-columns: 1fr; gap: 0; }
+  .contact { padding: 48px 0 56px; }
   .hero { padding: 40px 0 48px; }
   h1 { font-size: 32px; }
   .about, .services { padding: 48px 0; }
