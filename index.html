@@ -7,20 +7,16 @@
 <meta name="description" content="Sistem Sports is an independent football consultancy based in Berlin, bridging African football and the global game. Strategic advice for clubs, investors and football stakeholders.">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
 <header class="site-head">
   <div class="wrap head-inner">
-    <a href="#top" class="logo" aria-label="Sistem Sports – back to top">
-      <img src="assets/sistem-sports-icon.png" alt="" width="40" height="40">
-      <span class="logo-text">Sistem Sports</span>
-    </a>
+    <a href="#top" class="logo"><img src="assets/sistem-sports-wordmark.png" alt="Sistem Sports" width="449" height="127"></a>
     <nav aria-label="Main">
-      <a href="#services">Services</a>
       <a href="#about">About</a>
+      <a href="#services">Services</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -28,71 +24,60 @@
 
 <main id="top">
 
-  <!-- HERO – BILD 1: Querformat, z. B. Stadion oder Trainingsplatz.
-       Später: <img class="hero-img" src="assets/bild-1.jpg" alt="..."> in .hero-media einsetzen -->
   <section class="hero">
-    <div class="hero-media" aria-hidden="true"><span class="slot-label">Image 1 · landscape</span></div>
-    <div class="wrap hero-content">
-      <h1>Independent Football Consulting</h1>
-      <p class="hero-claim">Bridging African football and the global game.</p>
-      <p class="hero-sub">Strategic advice for clubs, investors and football stakeholders, based in Berlin.</p>
-      <a class="button" href="#contact">Discuss a project</a>
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Independent Football Consulting</h1>
+        <p class="claim">Bridging African football and the global game.</p>
+        <p>Strategic advice for clubs, investors and football stakeholders – built on in-depth knowledge of African football and a worldwide network.</p>
+        <a class="button" href="#contact">Discuss a project</a>
+      </div>
+      <!-- BILD 1 (Querformat 4:3): ersetzen durch <img class="pic" src="assets/bild-1.jpg" alt="..."> -->
+      <div class="pic slot ratio-43" aria-hidden="true">Image 1</div>
     </div>
   </section>
 
-  <section class="intro">
-    <div class="wrap intro-grid">
-      <h2 class="statement">Giving football projects a clear direction.</h2>
-      <div class="intro-text">
-        <p>Sistem Sports is an independent football consultancy founded by Bastian Sistemich. The focus lies on turning ambition into a coherent, workable strategy that connects sporting vision, squad structure and commercial positioning.</p>
-        <p>African football holds exceptional talent and considerable untapped potential, while clubs and investors worldwide are looking for reliable access, sound assessments and trusted partners. Sistem Sports bridges that gap through structured analysis, local expertise and long-standing relationships on the ground.</p>
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <!-- BILD 2 (Querformat 4:3): ersetzen durch <img class="pic" src="assets/bild-2.jpg" alt="..."> -->
+      <div class="pic slot ratio-43" aria-hidden="true">Image 2</div>
+      <div>
+        <h2>Giving football projects a clear direction</h2>
+        <p>Sistem Sports is an independent football consultancy based in Berlin. The focus lies on turning ambition into a coherent, workable strategy that connects sporting vision, squad structure and commercial positioning.</p>
+        <p>African football holds exceptional talent and considerable untapped potential. Sistem Sports connects it with clubs, investors and partners in Europe, the United States and beyond – through structured analysis, local expertise and long-standing relationships on the ground.</p>
       </div>
     </div>
   </section>
 
   <section id="services" class="services">
     <div class="wrap">
-      <h2 class="section-title">Services</h2>
-
-      <div class="service-row">
-        <h3>Clubs</h3>
-        <div>
-          <p>A clear sporting identity, recruitment that follows a long-term plan, and an honest view of where the club stands today.</p>
+      <h2>Services</h2>
+      <div class="service-grid">
+        <div class="service">
+          <h3>Clubs</h3>
           <ul>
             <li>Sporting concept and technical direction</li>
             <li>Recruitment strategy and long-term vision</li>
             <li>Analysis of economic, technical and sporting strengths and weaknesses</li>
           </ul>
         </div>
-      </div>
-
-      <div class="service-row">
-        <h3>Investors, officials and sponsors</h3>
-        <div>
-          <p>Independent assessments before investing in clubs, academies or football projects, and reliable access to African football.</p>
+        <div class="service">
+          <h3>Investors, officials and sponsors</h3>
           <ul>
             <li>Feasibility studies and due diligence</li>
             <li>Market entry in Africa</li>
             <li>Sponsorship strategy and partner matching</li>
           </ul>
         </div>
-      </div>
-
-      <div class="service-row">
-        <h3>Agents and agencies</h3>
-        <div>
-          <p>A sound basis for decisions in African markets.</p>
+        <div class="service">
+          <h3>Agents and agencies</h3>
           <ul>
             <li>Scouting and market intelligence across Africa</li>
             <li>Access to academies, clubs and local partners</li>
           </ul>
         </div>
-      </div>
-
-      <div class="service-row">
-        <h3>Players</h3>
-        <div>
-          <p>Independent first guidance for young players: an honest assessment of current level and potential, and realistic next steps.</p>
+        <div class="service">
+          <h3>Players</h3>
           <ul>
             <li>Career guidance and potential assessment</li>
           </ul>
@@ -101,36 +86,17 @@
     </div>
   </section>
 
-  <!-- BILD 2: z. B. Spielszene oder Akademie in Afrika.
-       Später: <img src="assets/bild-2.jpg" alt="..."> in .band-media einsetzen -->
-  <section class="band">
-    <div class="band-media" aria-hidden="true"><span class="slot-label">Image 2</span></div>
-    <div class="band-text">
-      <h2>A strong focus on African football, connected worldwide.</h2>
-      <p>African football is at the heart of Sistem Sports. The aim is to unlock its potential by creating sustainable connections between African talent, clubs and academies and partners in Europe, the United States and beyond.</p>
-      <p>A worldwide network ensures that the right contacts can be established wherever a project requires them.</p>
-    </div>
-  </section>
-
-  <!-- ABOUT – BILD 3: Porträt von Bastian (Hochformat).
-       TEXT IST ENTWURF und wird nach Abstimmung ersetzt. -->
-  <section id="about" class="about">
-    <div class="wrap about-grid">
-      <div class="portrait" aria-hidden="true"><span class="slot-label">Image 3 · portrait</span></div>
-      <div class="about-text">
-        <h2 class="section-title">About Bastian Sistemich</h2>
-        <p>Bastian Sistemich founded Sistem Sports to bring structure and long-term thinking to international football projects. With a background in applied geography and business, he combines market analysis with practical experience in scouting and club development.</p>
-        <p>His work centres on African football, with a particular focus on West Africa, and on building reliable connections to clubs, investors and partners in Europe and the United States.</p>
+  <section id="contact" class="founder">
+    <div class="wrap founder-grid">
+      <!-- BILD 3 (Porträt 4:5): ersetzen durch <img class="pic" src="assets/bild-3.jpg" alt="Bastian Sistemich"> -->
+      <div class="pic slot ratio-45" aria-hidden="true">Image 3</div>
+      <div>
+        <h2>Bastian Sistemich</h2>
+        <p class="role">Founder, Sistem Sports</p>
+        <!-- ABOUT-TEXT: Entwurf, wird nach Abstimmung ersetzt -->
+        <p>Bastian Sistemich founded Sistem Sports to bring structure and long-term thinking to international football projects, with a particular focus on African football and its connections to Europe and the United States.</p>
+        <p class="contact-line">For inquiries or project discussions:<br><a href="mailto:info@sistemsports.com">info@sistemsports.com</a></p>
       </div>
-    </div>
-  </section>
-
-  <section id="contact" class="contact">
-    <div class="wrap">
-      <h2>Discuss your project</h2>
-      <p>For inquiries or project discussions, write to</p>
-      <a class="contact-mail" href="mailto:info@sistemsports.com">info@sistemsports.com</a>
-      <p class="contact-place">Sistem Sports, Berlin, Germany</p>
     </div>
   </section>
 
@@ -138,7 +104,7 @@
 
 <footer class="site-foot">
   <div class="wrap foot-inner">
-    <span>© 2026 Sistem Sports, Bastian Sistemich</span>
+    <span>© 2026 Sistem Sports, Bastian Sistemich, Berlin</span>
     <span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
   </div>
 </footer>
